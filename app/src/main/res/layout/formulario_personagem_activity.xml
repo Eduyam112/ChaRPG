@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context= ".ui.activity.FormularioPersonagemActivity">
+
+        <EditText
+            android:id="@+id/nome_activity_formulario_personagem"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="30dp"
+            android:hint="Nome"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Spinner
+            android:id="@+id/spinner_classe"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Classe"
+            app:layout_constraintEnd_toEndOf="@id/nome_activity_formulario_personagem"
+            app:layout_constraintStart_toStartOf="@id/nome_activity_formulario_personagem"
+            app:layout_constraintTop_toBottomOf="@id/nome_activity_formulario_personagem" />
+
+        <Spinner
+            android:id="@+id/spinner_nivel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:hint="Nível"
+            android:inputType="numberDecimal"
+            app:layout_constraintEnd_toEndOf="@id/spinner_classe"
+            app:layout_constraintStart_toStartOf="@id/spinner_classe"
+            app:layout_constraintTop_toBottomOf="@id/spinner_classe" />
+
+        <Button
+            android:id="@+id/botaoSalvar_activity_formulario_personagem"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_margin="50dp"
+            android:text="Salvar"
+            app:layout_constraintVertical_bias="1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spinner_nivel"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
